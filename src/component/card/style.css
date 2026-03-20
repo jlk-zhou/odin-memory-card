@@ -1,0 +1,30 @@
+.card {
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  padding: 20px; 
+  border: 3px solid #B3A125; 
+  background: linear-gradient(to bottom, #af0707 48%, black 48%, black 52%, rgb(233, 233, 233) 52%); 
+  border-radius: 50%; 
+  position: relative; 
+  box-shadow: 5px 5px 5px black; 
+}
+
+.card::before {
+  content: ""; 
+  position: absolute; 
+  top: 50%; 
+  left: 50%; 
+  transform: translate(-50%, -50%); 
+  width: 30px; 
+  height: 30px; 
+  background-color: white; 
+  border-radius: 50%; 
+  border: 5px solid black; 
+  z-index: 0;
+}
+
+.card img {
+  max-width: 100%;
+  z-index: 1; 
+}
