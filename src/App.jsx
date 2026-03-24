@@ -1,8 +1,11 @@
 import { Gameboard } from "./component/gameboard/Gameboard";
-import "./App.css"
+import { Scoreboard } from "./component/scoreboard/Scoreboard";
+
+import "./App.css";
 function App() {
   return (
     <>
+      <Scoreboard />
       <Gameboard />
     </>
   );

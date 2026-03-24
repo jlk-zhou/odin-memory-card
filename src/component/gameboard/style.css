@@ -2,5 +2,7 @@
   display: grid; 
   grid-template-columns: repeat(2, 1fr); 
   grid-template-rows: repeat(4, 1fr); 
-  gap: 20px; 
+  gap: clamp(20px, calc(-1.477px + 6.711vw), 50px);
+  margin: clamp(30px, calc(-20.112px + 15.66vw), 100px); 
+  margin-top: 0px; 
 }
