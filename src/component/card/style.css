@@ -16,15 +16,23 @@
   top: 50%; 
   left: 50%; 
   transform: translate(-50%, -50%); 
-  width: 30px; 
-  height: 30px; 
+  width: clamp(30px, calc(15.682px + 4.474vw), 50px); 
+  height: clamp(30px, calc(15.682px + 4.474vw), 50px); 
   background-color: white; 
   border-radius: 50%; 
-  border: 5px solid black; 
+  border: clamp(5px, calc(2.852px + 0.671vw), 8px) solid black; 
   z-index: 0;
 }
 
 .card img {
   max-width: 100%;
   z-index: 1; 
+}
+
+@media (min-width: 768px) {
+  .card::before {
+    width: clamp(40px, calc(13.333px + 3.472vw), 80px); 
+    height: clamp(40px, calc(13.333px + 3.472vw), 80px); 
+    border: clamp(8px, calc(2.667px + 0.694vw), 16px) solid black; 
+  }
 }

@@ -1,8 +1,18 @@
 .cards {
-  display: grid; 
-  grid-template-columns: repeat(2, 1fr); 
-  grid-template-rows: repeat(4, 1fr); 
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(4, 1fr);
   gap: clamp(20px, calc(-1.477px + 6.711vw), 50px);
-  margin: clamp(30px, calc(-20.112px + 15.66vw), 100px); 
-  margin-top: 0px; 
+  margin: clamp(30px, calc(-20.112px + 15.66vw), 100px);
+  margin-top: 0px;
+}
+
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: clamp(30px, calc(-10px + 5.208vw), 90px);
+    margin: clamp(50px, calc(3.333px + 6.076vw), 120px);
+    margin-top: clamp(1.25rem, calc(0.568rem + 3.409vw), 3.13rem); 
+  }
 }
