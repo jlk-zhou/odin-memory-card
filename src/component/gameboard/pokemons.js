@@ -1,4 +1,4 @@
-export const pokemons = [
+export const initPokemonsList = [
   {
     name: "pikachu",
     uuid: "8341296a-6392-4d6e-917c-901682d24896",
