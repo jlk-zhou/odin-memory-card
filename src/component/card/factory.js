@@ -1,6 +1,8 @@
 const flipper = (context) => {
   return {
-    flip: () => (context.flipped = true),
+    flip: () => {
+      context.flipped = true; 
+    },
   };
 };
 
@@ -23,12 +25,13 @@ const imageGetter = (context) => {
   };
 };
 
-export const createCard = ({ pokemonName }) => {
+export const createCard = ({ pokemonName, uuid }) => {
   let flipped = false;
-  const context = { pokemonName, flipped };
+  const context = { pokemonName, uuid, flipped };
 
   return {
     pokemonName: pokemonName,
+    uuid: uuid, 
     flipped: flipped,
     ...imageGetter(context),
     ...flipper(context),

@@ -40,15 +40,14 @@
   gap: 10px;
 }
 
-.win-message {
-  font-size: clamp(1rem, calc(0.286rem + 3.571vw), 2rem);
+.message {
+  font-size: clamp(0.88rem, calc(0.693rem + 0.909vw), 1.38rem);
 }
 
 .restart {
   all: unset;
-  width: clamp(18px, calc(7.978px + 3.132vw), 32px);
-  height: clamp(18px, calc(7.978px + 3.132vw), 32px);
-  cursor: pointer;
+  width: clamp(14px, calc(10.4px + 1.125vw), 32px);
+  height: clamp(14px, calc(10.4px + 1.125vw), 32px);
 }
 
 @keyframes rotate360 {

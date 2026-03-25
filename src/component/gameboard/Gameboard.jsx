@@ -1,26 +1,20 @@
 import { Card } from "../card/Card";
+
 import { createPokemons } from "./factory";
 import { initPokemonsList } from "./pokemons";
 import { useState } from "react";
 
 import "./style.css";
 
-export function Gameboard() {
-  const [pokemonsList, setPokemonsList] = useState(initPokemonsList);
-  const pokemons = createPokemons({ list: initPokemonsList });
-
-  function handleClick() {
-    pokemons.shuffle();
-    const nextList = [...pokemons.list]
-    setPokemonsList(nextList);
-  }
-
+export function Gameboard({ cards, handleClick }) {
   return (
     <div className="cards">
-      {pokemonsList.map((pokemon) => (
+      {cards.map((card) => (
         <Card
-          key={pokemon.uuid}
-          pokemonName={pokemon.name}
+          key={card.uuid}
+          id={card.uuid}
+          pokemonName={card.pokemonName}
+          flipped={card.flipped}
           handleClick={handleClick}
         />
       ))}

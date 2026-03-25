@@ -3,7 +3,7 @@ import { createCard } from "./factory";
 
 import "./style.css";
 
-export function Card({ pokemonName, handleClick }) {
+export function Card({ pokemonName, id, handleClick }) {
   const card = createCard({ pokemonName: pokemonName});
   const [imageURL, setImageURL] = useState(null);
 
@@ -20,7 +20,7 @@ export function Card({ pokemonName, handleClick }) {
   }, [card, imageURL]);
 
   return (
-    <button className="card" onClick={handleClick}>
+    <button className="card" id={id} onClick={handleClick}>
       <img src={imageURL} alt={card.pokemonName} />
     </button>
   );

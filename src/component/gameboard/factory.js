@@ -1,7 +1,9 @@
+import { createCard } from "../card/factory";
+
 const shuffler = (context) => {
   return {
     shuffle: () => {
-      const array = context.list; 
+      const array = context.cards;
       for (let i = array.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         const temp = array[i];
@@ -13,9 +15,12 @@ const shuffler = (context) => {
 };
 
 export const createPokemons = ({ list }) => {
-  const context = { list };
+  let cards = list.map((pokemon) =>
+    createCard({ pokemonName: pokemon.name, uuid: pokemon.uuid }),
+  ); 
+  const context = { cards };
   return {
-    list: list,
+    cards: cards,
     ...shuffler(context),
   };
 };
